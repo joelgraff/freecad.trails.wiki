@@ -1,5 +1,9 @@
 [[https://github.com/joelgraff/freecad.trails/raw/dev/freecad/trails/resources/wiki/gis_opening.png]]
 
+More GIS-information
+[[changelog]]
+[[country specific]]
+
 ## Summary
 There are several GIS-tools available within the Trials workbench. You can import all sort of GIS-data of a certain location. 
 The idea is to keep the tools understandable for users without too much knowledge about GIS.
