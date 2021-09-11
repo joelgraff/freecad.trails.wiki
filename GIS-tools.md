@@ -52,3 +52,5 @@ A WFS is providing vector data. It can be imported as
 This is a specific function within the Netherlands. It imports a lot of relevant 2D/3D GIS-data including the BGT.
 
 [[https://github.com/joelgraff/freecad.trails/raw/dev/freecad/trails/resources/wiki/gis_pdok.gif]]
+
+[[https://github.com/joelgraff/freecad.trails/raw/dev/freecad/trails/resources/wiki/gis_3D.png]]
