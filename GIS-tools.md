@@ -20,10 +20,10 @@ If you are going to use WFS/WMS we need to select the local CRS(Coordinate Refer
 
 They are available in the dropdown menu. The LAT/LON value will be converted to the particular CRS.
 Some examples of a CRS which are usually used per country.
--Belgium: EPSG 31370
--Netherlands: EPSG 28992
--Spain: EPSG 25830
--Scotland: EPSG 27700
+* Belgium: EPSG 31370
+* Netherlands: EPSG 28992
+* Spain: EPSG 25830
+* Scotland: EPSG 27700
 
 [[https://github.com/joelgraff/freecad.trails/raw/dev/freecad/trails/resources/wiki/gis_set_crs.gif]]
 
