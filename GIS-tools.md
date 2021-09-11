@@ -12,8 +12,7 @@ You can zoom in/out the map or enter an address and hit the searchbutton.
 The boundingbox is the area which we are going to download.
 You can choose which background you want to show(aerialphoto/OSM/ESRI maps etc).
 
-IMAGE
-
+[[https://github.com/joelgraff/freecad.trails/raw/dev/freecad/trails/resources/wiki/gis_set_geolocation.gif]]
 
 If you are going to use WFS/WMS/TMS we need to select the local CRS(Coordinate Reference System) https://en.wikipedia.org/wiki/Spatial_reference_system
 
