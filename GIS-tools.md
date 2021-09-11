@@ -1,12 +1,12 @@
-==Summary==
+## Summary
 There are several GIS-tools available within the Trials workbench. You can import all sort of GIS-data of a certain location. 
 The idea is to keep the tools understandable for users without too much knowledge about GIS.
 
-State of the GIS-tools
+## State of the GIS-tools
 Geolocation/TMS/WMS/WFS/PDOK are documented here.
 The other GIS-tools will also be documented here in the near future and will be updated too.
 
-Set Geolocation
+## Set Geolocation
 First we start to define the location on earth. 
 You can zoom in/out the map or enter an address and hit the searchbutton.
 The boundingbox is the area which we are going to download.
@@ -26,7 +26,7 @@ Some examples of a CRS which are usually used per country.
 
 IMAGE 2
 
-Import TMS
+## Import TMS
 TMS is the abbrevation for Tile Map Service.(https://en.wikipedia.org/wiki/Tile_Map_Service)
 With this function you can load an aerialphoto or map from any place in the world. You can enter your own server as well.
 When you change the zoomlevel the resolution will be less. Be carefull with big boundingboxes and high zoomlevel. It can result in 
@@ -35,7 +35,7 @@ extreme large images.
 IMAGE TMS
 
 
-Import WMS
+## Import WMS
 WMS stands for Web Map Service. (https://en.wikipedia.org/wiki/Web_Map_Service#:~:text=A%20Web%20Map%20Service%20(WMS,provided%20by%20a%20GIS%20database.)
 With this function you can load images from GIS-servers using the WMS protocol. There are several standard WMS-servers available. You can also
 add type your own server.
@@ -44,14 +44,14 @@ add type your own server.
 IMAGE WMS
 
 
-Import WFS
+## Import WFS
 WFS stands for Web Feature Service.  https://en.wikipedia.org/wiki/Web_Feature_Service
 A WFS is providing vector data. It can be imported as 
 
 IMAGE WFS
 
 
-Import PDOK(NL)
+## Import PDOK(NL)
 This is a specific function within the Netherlands. It imports a lot of relevant 2D/3D GIS-data including the BGT.
 
 IMAGE 
