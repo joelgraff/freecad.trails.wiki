@@ -1,3 +1,5 @@
+[[https://github.com/joelgraff/freecad.trails/raw/dev/freecad/trails/resources/wiki/gis_opening.png]]
+
 ## Summary
 There are several GIS-tools available within the Trials workbench. You can import all sort of GIS-data of a certain location. 
 The idea is to keep the tools understandable for users without too much knowledge about GIS.
@@ -23,7 +25,9 @@ Some examples of a CRS which are usually used per country.
 -Spain: EPSG 25830
 -Scotland: EPSG 27700
 
-IMAGE 2
+[[https://github.com/joelgraff/freecad.trails/raw/dev/freecad/trails/resources/wiki/gis_set_geolocation.gif]]
+
+[[https://github.com/joelgraff/freecad.trails/raw/dev/freecad/trails/resources/wiki/gis_set_crs.gif]]
 
 ## Import TMS
 TMS is the abbrevation for Tile Map Service.(https://en.wikipedia.org/wiki/Tile_Map_Service)
@@ -31,28 +35,22 @@ With this function you can load an aerialphoto or map from any place in the worl
 When you change the zoomlevel the resolution will be less. Be carefull with big boundingboxes and high zoomlevel. It can result in 
 extreme large images.
 
-IMAGE TMS
-
+[[https://github.com/joelgraff/freecad.trails/raw/dev/freecad/trails/resources/wiki/gis_tms.gif]]
 
 ## Import WMS
 WMS stands for Web Map Service. (https://en.wikipedia.org/wiki/Web_Map_Service#:~:text=A%20Web%20Map%20Service%20(WMS,provided%20by%20a%20GIS%20database.)
 With this function you can load images from GIS-servers using the WMS protocol. There are several standard WMS-servers available. You can also
 add type your own server.
 
-
-IMAGE WMS
-
+[[https://github.com/joelgraff/freecad.trails/raw/dev/freecad/trails/resources/wiki/gis_wms.gif]]
 
 ## Import WFS
 WFS stands for Web Feature Service.  https://en.wikipedia.org/wiki/Web_Feature_Service
 A WFS is providing vector data. It can be imported as 
 
-IMAGE WFS
-
+[[https://github.com/joelgraff/freecad.trails/raw/dev/freecad/trails/resources/wiki/gis_wfs.gif]]
 
 ## Import PDOK(NL)
 This is a specific function within the Netherlands. It imports a lot of relevant 2D/3D GIS-data including the BGT.
 
-IMAGE 
-
-
+[[https://github.com/joelgraff/freecad.trails/raw/dev/freecad/trails/resources/wiki/gis_pdok.gif]]
