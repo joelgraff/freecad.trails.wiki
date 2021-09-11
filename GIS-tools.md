@@ -16,7 +16,7 @@ You can choose which background you want to show(aerialphoto/OSM/ESRI maps etc).
 
 [[https://github.com/joelgraff/freecad.trails/raw/dev/freecad/trails/resources/wiki/gis_set_geolocation.gif]]
 
-If you are going to use WFS/WMS/TMS we need to select the local CRS(Coordinate Reference System) https://en.wikipedia.org/wiki/Spatial_reference_system
+If you are going to use WFS/WMS we need to select the local CRS(Coordinate Reference System) https://en.wikipedia.org/wiki/Spatial_reference_system
 
 They are available in the dropdown menu. The LAT/LON value will be converted to the particular CRS.
 Some examples of a CRS which are usually used per country.
