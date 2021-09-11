@@ -10,6 +10,8 @@ More GIS-information
 There are several GIS-tools available within the Trials workbench. You can import all sort of GIS-data of a certain location. 
 The idea is to keep the tools understandable for users without too much knowledge about GIS.
 
+We try to avoid using GDAL as dependency because it's complicated to install. The documented modules below do not use any python dependency other then deliverd with the installation of the workbench.
+
 ## State of the GIS-tools
 Geolocation/TMS/WMS/WFS/PDOK are documented here.
 The other GIS-tools will also be documented here in the near future and will be updated too.
