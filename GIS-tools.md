@@ -1,7 +1,9 @@
 [[https://github.com/joelgraff/freecad.trails/raw/dev/freecad/trails/resources/wiki/gis_opening.png]]
 
 More GIS-information
+
 [[changelog]]
+
 [[country specific]]
 
 ## Summary
