@@ -25,8 +25,6 @@ Some examples of a CRS which are usually used per country.
 -Spain: EPSG 25830
 -Scotland: EPSG 27700
 
-[[https://github.com/joelgraff/freecad.trails/raw/dev/freecad/trails/resources/wiki/gis_set_geolocation.gif]]
-
 [[https://github.com/joelgraff/freecad.trails/raw/dev/freecad/trails/resources/wiki/gis_set_crs.gif]]
 
 ## Import TMS
